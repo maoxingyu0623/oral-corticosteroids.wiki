@@ -1,0 +1,2 @@
+Welcome to the oral-corticosteroids wiki! 
+Oral corticosteroids (OCS) are commonly used to treat severe or persistent asthma. Oral corticosteroids work by reducing airway inflammation, which helps relieve symptoms such as wheezing, shortness of breath and chest tightness. However, due to potential side effects, they are generally used for as short a time as possible and under strict medical supervision.
